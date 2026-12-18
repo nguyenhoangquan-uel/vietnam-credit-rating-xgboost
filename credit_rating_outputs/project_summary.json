@@ -1,0 +1,25 @@
+{
+  "student": "Nguyễn Hoàng Quân",
+  "student_id": "K234131618",
+  "training_shape": [
+    27001,
+    21
+  ],
+  "oos_shape": [
+    25000,
+    18
+  ],
+  "cv_folds": 2,
+  "smote_ratio": 0.08,
+  "smote_floor": 700,
+  "selected_models": {
+    "NHOMNO": "XGBoost",
+    "NHOMNOMOI": "XGBoost"
+  },
+  "test_macro_f1": {
+    "NHOMNO": 0.6831672522413074,
+    "NHOMNOMOI": 0.6418243317030401
+  },
+  "raw_oos_constraint_violations": 979,
+  "final_prediction_file": "Nguyen_Hoang_Quan_K234131618_OOS_predictions.csv"
+}
