@@ -1,0 +1,25 @@
+# Raw datasets, confidential OOS files, trained binaries & reference textbooks
+*.xlsx
+*.zip
+*.pdf
+*.joblib
+*OOS_predictions*.csv
+lendingclub_*.csv
+Out_of_sample_data*.csv
+Predictions_Output.csv
+Final Project/
+
+# Scratch / intermediate notebooks
+Copy_of_Untitled1.ipynb
+Untitled-1.ipynb
+K234131618.ipynb
+K234131618_NHQuan*.ipynb
+main_final.ipynb
+NguyenHoangQuan-K234131618.ipynb
+tín_dụng.ipynb
+
+# Python / IDE artifacts
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
